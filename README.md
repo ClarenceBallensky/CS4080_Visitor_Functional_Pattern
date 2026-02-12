@@ -12,4 +12,7 @@ functional language. It should let you bundle all of the operations on one type 
 1. Make sure you have [Haskell](https://www.haskell.org/ghcup/) installed with GHC, cabal, and Haskell Language Server
 2. Clone this repository
 3. Use the `cd` command in your terminal to redirect to the location of Animals.hs on your machine
-4. Run `runghc Animals.hs` on your terminal 
+4. Run `runghc Animals.hs` on your terminal
+
+#### Expected result
+<img width="405" height="89" alt="image" src="https://github.com/user-attachments/assets/104d7b13-bde2-4eeb-b94d-b251ace63738" />
